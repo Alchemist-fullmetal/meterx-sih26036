@@ -9,7 +9,7 @@ meterx-sih26036
 ## Suggested description
 
 ```text
-MeterX — SIH26036 showcase. Digital Legal Metrology verification, certification and instrument lifecycle management platform. Source private; live demo and architecture documented here.
+MeterX — SIH26036 showcase & architecture companion for digital Legal Metrology verification, certification, and instrument lifecycle management. Source in meterix-sih.
 ```
 
 ## Suggested GitHub topics

@@ -5,9 +5,9 @@
 MeterX is a Smart India Hackathon 2026 project for **SIH26036**, focused on digitising the verification, certification, and lifecycle management of weighing and measuring instruments used under Legal Metrology.
 
 **Live Demo:** `https://meterix-sih.vercel.app/`  
-**Source Code:** Private due to SIH project restrictions  
+**Source Code:** [Alchemist-fullmetal/meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih)  
 
-> **Note:** This repository is a public project showcase. The production/SIH implementation is intentionally kept private.
+> **Note:** This repository serves as the high-level architecture and showcase companion for MeterX. The full-stack source code is available in [meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih).
 
 ---
 
@@ -87,11 +87,11 @@ flowchart TB
 
 More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
-## Public Demo
+## Public Demo & Source
 
-This repository is a **showcase repository**, not the production/source repository.
+This repository is a **showcase and architecture companion** for MeterX. The full-stack implementation is available at [Alchemist-fullmetal/meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih).
 
-The deployed demo can be linked here:
+The deployed demo can be accessed here:
 
 ```text
 https://meterix-sih.vercel.app/
@@ -103,20 +103,10 @@ MeterX is a student prototype created for Smart India Hackathon 2026. It is **no
 
 ## Screenshots
 
-Add real screenshots from your deployed MeterX build to the `screenshots/` directory.
+### Landing & System Overview
+![Meterix landing view](screenshots/01-landing-home.png)
 
-Recommended set:
-
-1. Landing / dashboard
-2. Instrument registration
-3. Verification application
-4. Officer / inspection workflow
-5. Instrument history
-6. QR-enabled certificate
-7. Public certificate verification
-8. Expiry / re-verification view
-
-See [screenshots/README.md](screenshots/README.md).
+Additional workflow screenshots (instrument registration, inspection, and QR certificate verification) can be added to [screenshots/](screenshots/README.md) as demo walkthroughs are captured.
 
 ## Repository Scope
 
@@ -128,16 +118,7 @@ This repository intentionally contains:
 - live-demo reference
 - screenshots you choose to publish
 
-It intentionally does **not** contain:
-
-- application source code
-- API implementation
-- database credentials
-- environment files
-- private SIH material
-- secrets or deployment tokens
-
-See [docs/PRIVACY.md](docs/PRIVACY.md).
+It intentionally omits credentials, environment files, and database dumps (see [docs/PRIVACY.md](docs/PRIVACY.md)), while linking to the full source repository at [meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih).
 
 ## SIH Context
 
@@ -149,9 +130,13 @@ See [docs/PRIVACY.md](docs/PRIVACY.md).
 
 ## Status
 
-**Portfolio / SIH demonstration repository**
+**Portfolio / SIH showcase & architecture companion**
 
-The working implementation remains private. This public repository exists so recruiters, mentors, and reviewers can understand the problem, architecture, feature scope, and access the deployed demo without exposing the private codebase.
+This public repository gives recruiters, mentors, and reviewers a concise overview of the problem, architecture, and feature scope alongside the live demo and full source code in [Alchemist-fullmetal/meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih).
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
 
 ---
 

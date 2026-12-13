@@ -20,9 +20,7 @@ The PWA approach allows the interface to remain mobile-friendly for field-orient
 
 ### 2. NestJS Backend
 
-The API layer coordinates application workflow, role-based operations, instrument records, verification state, certificate generation, and public verification requests.
-
-Implementation details are intentionally omitted from this public repository.
+The API layer coordinates application workflow, role-based operations, instrument records, verification state, certificate generation, and public verification requests. See [Alchemist-fullmetal/meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih) for the full backend implementation.
 
 ### 3. PostgreSQL
 

@@ -1,10 +1,8 @@
 # Public Repository & Privacy Policy
 
-## Why the source is not public
+## Repository & Showcase Scope
 
-MeterX was developed as a Smart India Hackathon project. The working implementation is intentionally kept outside this public showcase repository.
-
-This repository is designed to demonstrate the project without exposing the private implementation.
+MeterX was developed as a Smart India Hackathon project. This companion repository documents the architecture, live demo, and screenshots while keeping the full implementation in [Alchemist-fullmetal/meterix-sih](https://github.com/Alchemist-fullmetal/meterix-sih).
 
 ## What is safe to publish here
 
